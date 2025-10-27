@@ -1,0 +1,4 @@
+C:\Users\Asus\Desktop\algoritmatasarımıveanalizi\codes\Merve\Java\obj\Debug\net6.0\AntColonyOptimization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\algoritmatasarımıveanalizi\codes\Merve\Java\obj\Debug\net6.0\AntColonyOptimization.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\algoritmatasarımıveanalizi\codes\Merve\Java\obj\Debug\net6.0\AntColonyOptimization.AssemblyInfo.cs
+C:\Users\Asus\Desktop\algoritmatasarımıveanalizi\codes\Merve\Java\obj\Debug\net6.0\AntColonyOptimization.csproj.CoreCompileInputs.cache
